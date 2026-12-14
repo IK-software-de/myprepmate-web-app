@@ -60,66 +60,6 @@
     "size": 63352
   },
   {
-    "path": "assets/fonts/HankenGrotesk-Regular.ttf",
-    "url": "https://fonts.gstatic.com/s/a/956414e58193ccf0e310474863f25057523ad3572d5c9d6ba75ddf77b3babf12.ttf",
-    "sha256": "956414e58193ccf0e310474863f25057523ad3572d5c9d6ba75ddf77b3babf12",
-    "size": 57224
-  },
-  {
-    "path": "assets/fonts/HankenGrotesk-Medium.ttf",
-    "url": "https://fonts.gstatic.com/s/a/6343cd88c58a6c2f1156bbb86882e0c3f04db34be2bc66e7a294ef5c0a55f4f5.ttf",
-    "sha256": "6343cd88c58a6c2f1156bbb86882e0c3f04db34be2bc66e7a294ef5c0a55f4f5",
-    "size": 57216
-  },
-  {
-    "path": "assets/fonts/HankenGrotesk-SemiBold.ttf",
-    "url": "https://fonts.gstatic.com/s/a/6dd6e94c87b1cfaac4fb7c3a50827eca02021238e3bb02d7a00bb5a94ea070a2.ttf",
-    "sha256": "6dd6e94c87b1cfaac4fb7c3a50827eca02021238e3bb02d7a00bb5a94ea070a2",
-    "size": 57188
-  },
-  {
-    "path": "assets/fonts/HankenGrotesk-Bold.ttf",
-    "url": "https://fonts.gstatic.com/s/a/753c8c35eee400eb1a46e4a46012c1e50a1e3b95fe7668cece45411d7d957b47.ttf",
-    "sha256": "753c8c35eee400eb1a46e4a46012c1e50a1e3b95fe7668cece45411d7d957b47",
-    "size": 57120
-  },
-  {
-    "path": "assets/fonts/HankenGrotesk-ExtraBold.ttf",
-    "url": "https://fonts.gstatic.com/s/a/0be566fab5fdf4b52b257bcb10f7f831e17a74f73df9f420db4592676a5886d3.ttf",
-    "sha256": "0be566fab5fdf4b52b257bcb10f7f831e17a74f73df9f420db4592676a5886d3",
-    "size": 57172
-  },
-  {
-    "path": "assets/fonts/Inter-Regular.ttf",
-    "url": "https://fonts.gstatic.com/s/a/ecdb53099b1a68cd24c6900ea5beeafec81bd3c8cb9d0f3c51b9986583ba3982.ttf",
-    "sha256": "ecdb53099b1a68cd24c6900ea5beeafec81bd3c8cb9d0f3c51b9986583ba3982",
-    "size": 303384
-  },
-  {
-    "path": "assets/fonts/Inter-Medium.ttf",
-    "url": "https://fonts.gstatic.com/s/a/492dec3bc33255f9d81bd5fb18704ad72f96f9b9318e4171bc9f9be9dd4bf44b.ttf",
-    "sha256": "492dec3bc33255f9d81bd5fb18704ad72f96f9b9318e4171bc9f9be9dd4bf44b",
-    "size": 308288
-  },
-  {
-    "path": "assets/fonts/Inter-SemiBold.ttf",
-    "url": "https://fonts.gstatic.com/s/a/d7ba633bab7f40576e539a7e934a1301d7618dceea59c743de477c2c493462fc.ttf",
-    "sha256": "d7ba633bab7f40576e539a7e934a1301d7618dceea59c743de477c2c493462fc",
-    "size": 309376
-  },
-  {
-    "path": "assets/fonts/Inter-Bold.ttf",
-    "url": "https://fonts.gstatic.com/s/a/b7e339223d56e8c4210c86f1ba87b3d43d6c47e03956ea56f0a7a938ae61b2a3.ttf",
-    "sha256": "b7e339223d56e8c4210c86f1ba87b3d43d6c47e03956ea56f0a7a938ae61b2a3",
-    "size": 309732
-  },
-  {
-    "path": "assets/fonts/Inter-ExtraBold.ttf",
-    "url": "https://fonts.gstatic.com/s/a/06fb8b97ad04af6b7fa9f2fb17d3763d28f6694f777f33dcf147e84c55a4e81a.ttf",
-    "sha256": "06fb8b97ad04af6b7fa9f2fb17d3763d28f6694f777f33dcf147e84c55a4e81a",
-    "size": 310348
-  },
-  {
     "path": "assets/fonts/SpaceMono-Regular.ttf",
     "url": "https://fonts.gstatic.com/s/a/aa54b134023455bae209a7394be5d936eac1bca46d8e605d136c0639440b7acd.ttf",
     "sha256": "aa54b134023455bae209a7394be5d936eac1bca46d8e605d136c0639440b7acd",
@@ -130,11 +70,5 @@
     "url": "https://fonts.gstatic.com/s/a/b4df88257fca899eb832e0c60a09e8ba54295efe311316176cc067e7b742a334.ttf",
     "sha256": "b4df88257fca899eb832e0c60a09e8ba54295efe311316176cc067e7b742a334",
     "size": 47484
-  },
-  {
-    "path": "assets/fonts/Poppins-Regular.ttf",
-    "url": "https://fonts.gstatic.com/s/a/2dd6eb23c4972b346197d272c4e2479b89ed240ece4d2b0e0cd89f0c1caa2710.ttf",
-    "sha256": "2dd6eb23c4972b346197d272c4e2479b89ed240ece4d2b0e0cd89f0c1caa2710",
-    "size": 154628
   }
 ]
