@@ -3904,7 +3904,7 @@
       this._name = t2;
     },
     BasicFoodEntry_tryParse(json, expectedSourceId) {
-      var t1, $name, categoryValue, category, unitValue, isWholeEgg, parsedUnit, unit, rawKcal, rawProtein, rawCarbs, rawFat, kcal, protein, carbs, fat, source, pieceWeightRaw, pieceWeightGrams, aliasesRaw, aliases, t2, _i, alias, _null = null,
+      var t1, $name, categoryValue, category, unitValue, isWholeEgg, parsedUnit, unit, rawKcal, rawProtein, rawCarbs, rawFat, kcal, protein, carbs, fat, source, pieceWeightRaw, pieceWeightGrams, aliasesRaw, aliases, t2, _i, alias, normalizedName, compactName, _null = null,
         slug = json.$index(0, "slug");
       if (typeof slug == "string") {
         t1 = $.$get$_slugPattern();
@@ -3965,8 +3965,13 @@
           B.JSArray_methods.add$1(aliases, alias);
         }
       }
+      normalizedName = A.normalizeSearchText($name);
+      t2 = A.RegExp_RegExp("[\\s-]+");
+      compactName = A.stringReplaceAllUnchecked(normalizedName, t2, "");
       t1 = A._setArrayType([$name], t1);
       B.JSArray_methods.addAll$1(t1, aliases);
+      if (compactName.length !== 0 && compactName !== normalizedName)
+        t1.push(compactName);
       return new A.BasicFoodEntry(slug, $name, aliases, category, unit, kcal, protein, carbs, fat, pieceWeightGrams, source, A.normalizeSearchText(B.JSArray_methods.join$1(t1, " ")));
     },
     BasicFoodEntry__parseUnit(value) {
