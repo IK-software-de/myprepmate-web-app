@@ -90,7 +90,9 @@
         var path = location.search.slice(1).split('&').map(function (part) {
           return part.replace(/~and~/g, '&');
         }).join('?');
-        window.history.replaceState(null, '', location.pathname.slice(0, -1) + path + location.hash);
+        var basePath = location.pathname.replace(/\/+$/, '');
+        var normalized = (basePath + path).replace(/^\/+/, '/');
+        window.history.replaceState(null, '', normalized + location.hash);
       }
     }(window.location));
 

@@ -21,7 +21,7 @@
       }
       var query = location.search ? '&' + location.search.slice(1).replace(/&/g, '~and~') : '';
       location.replace(
-        location.protocol + '//' + location.host + base + '/?/' + route + query + location.hash
+        location.protocol + '//' + location.host + base + '?/' + route + query + location.hash
       );
     }(window.location));
   </script>
